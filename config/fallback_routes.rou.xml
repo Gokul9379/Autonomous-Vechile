@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="55.55" color="1,0,0"/>
+    <vType id="autonomous" accel="3.0" decel="5.0" sigma="0.0" length="5" minGap="2.0" maxSpeed="33.33" color="0,1,0"/>
+    <route id="route_0" edges="1to2 2to5 5to4 4to1"/>
+    <route id="route_1" edges="1to4 4to7 7to8 8to5 5to2 2to1"/>
+    <vehicle id="veh_0" type="autonomous" route="route_0" depart="0"/>
+    <vehicle id="veh_1" type="car" route="route_0" depart="2"/>
+    <vehicle id="veh_2" type="car" route="route_0" depart="4"/>
+    <vehicle id="veh_3" type="car" route="route_0" depart="6"/>
+    <vehicle id="veh_4" type="car" route="route_0" depart="8"/>
+    <vehicle id="veh_5" type="autonomous" route="route_0" depart="10"/>
+    <vehicle id="veh_6" type="car" route="route_0" depart="12"/>
+    <vehicle id="veh_7" type="car" route="route_0" depart="14"/>
+    <vehicle id="veh_8" type="car" route="route_0" depart="16"/>
+    <vehicle id="veh_9" type="car" route="route_0" depart="18"/>
+    <vehicle id="veh_10" type="autonomous" route="route_0" depart="20"/>
+    <vehicle id="veh_11" type="car" route="route_0" depart="22"/>
+    <vehicle id="veh_12" type="car" route="route_0" depart="24"/>
+    <vehicle id="veh_13" type="car" route="route_0" depart="26"/>
+    <vehicle id="veh_14" type="car" route="route_0" depart="28"/>
+</routes>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <input>
+        <net-file value="D:\finalyear\config\fallback_grid.net.xml"/>
+        <route-files value="D:\finalyear\config\fallback_routes.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+        <step-length value="0.1"/>
+    </time>
+    <output>
+        <tripinfo-output value="D:\finalyear\results\tripinfo.xml"/>
+        <summary-output value="D:\finalyear\results\summary.xml"/>
+    </output>
+    <processing>
+        <collision.check-junctions value="true"/>
+        <collision.action value="warn"/>
+    </processing>
+    <report>
+        <verbose value="true"/>
+        <no-step-log value="false"/>
+    </report>
+</configuration>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <edge id="1to2" from="1" to="2" numLanes="2" speed="13.89"/>
+    <edge id="2to3" from="2" to="3" numLanes="2" speed="13.89"/>
+    <edge id="4to5" from="4" to="5" numLanes="2" speed="13.89"/>
+    <edge id="5to6" from="5" to="6" numLanes="2" speed="13.89"/>
+    <edge id="7to8" from="7" to="8" numLanes="2" speed="13.89"/>
+    <edge id="8to9" from="8" to="9" numLanes="2" speed="13.89"/>
+    <edge id="1to4" from="1" to="4" numLanes="2" speed="13.89"/>
+    <edge id="4to7" from="4" to="7" numLanes="2" speed="13.89"/>
+    <edge id="2to5" from="2" to="5" numLanes="2" speed="13.89"/>
+    <edge id="5to8" from="5" to="8" numLanes="2" speed="13.89"/>
+    <edge id="3to6" from="3" to="6" numLanes="2" speed="13.89"/>
+    <edge id="6to9" from="6" to="9" numLanes="2" speed="13.89"/>
+    
+    <edge id="2to1" from="2" to="1" numLanes="2" speed="13.89"/>
+    <edge id="3to2" from="3" to="2" numLanes="2" speed="13.89"/>
+    <edge id="5to4" from="5" to="4" numLanes="2" speed="13.89"/>
+    <edge id="6to5" from="6" to="5" numLanes="2" speed="13.89"/>
+    <edge id="8to7" from="8" to="7" numLanes="2" speed="13.89"/>
+    <edge id="9to8" from="9" to="8" numLanes="2" speed="13.89"/>
+    <edge id="4to1" from="4" to="1" numLanes="2" speed="13.89"/>
+    <edge id="7to4" from="7" to="4" numLanes="2" speed="13.89"/>
+    <edge id="5to2" from="5" to="2" numLanes="2" speed="13.89"/>
+    <edge id="8to5" from="8" to="5" numLanes="2" speed="13.89"/>
+    <edge id="6to3" from="6" to="3" numLanes="2" speed="13.89"/>
+    <edge id="9to6" from="9" to="6" numLanes="2" speed="13.89"/>
+</edges>
